@@ -7,28 +7,28 @@ List of currently avaiable spells:
 # Darkness
 ![darkness-demo](https://user-images.githubusercontent.com/32877348/137188001-c6e00842-38d4-4f99-af21-38a5744c24e9.gif)
 
-### Detect Magic
+# Detect Magic
 ![detect-magic-setup-demo](https://user-images.githubusercontent.com/32877348/137185627-3dbab25d-cc80-408e-ad6a-645e87b6d80f.gif)
 
-### Fog Cloud
+# Fog Cloud
 - "Number of Walls" refers to how many walls to surround the cloud with **_per spell level_**. This means that with a value of 12, the spell will place 12 walls surrounding the fog cloud at level 1, 24 at level 2 etc...
 ![fogwall-dialog](https://user-images.githubusercontent.com/32877348/137188711-dab92f9e-e6da-4563-a77a-cbbbbbbb6624.png)
 ![fogwall-demo](https://user-images.githubusercontent.com/32877348/137189518-fbc8a6c7-a766-49cf-83cd-702562b3a8bd.gif)
 
-### Steel Wind Strike
+# Steel Wind Strike
 ![sws-dialog](https://user-images.githubusercontent.com/32877348/137190366-ddd41459-7bb1-47c2-b29c-e8b67b45a597.png)
 ![sws-demo](https://user-images.githubusercontent.com/32877348/137191296-88113589-a903-46bb-bb72-03b781f8a4b2.gif)
 
-### Thunder Step
+# Thunder Step
 ![thunder-step](https://user-images.githubusercontent.com/32877348/137192646-fc4d788f-70c6-4a95-a67b-b7754679c98f.gif)
 
-### Call Lightning
+# Call Lightning
 ![call-lightning-chat-cards](https://user-images.githubusercontent.com/32877348/137196365-853ddd79-7ddd-4d5f-b045-a4a3f8bfef6c.png)
 ![call-lightning-dialog](https://user-images.githubusercontent.com/32877348/137193673-1a27238f-3869-48ff-b61b-c13a53ee4411.png)
 ![call-lightning-demo-start](https://user-images.githubusercontent.com/32877348/137196373-48868d28-e341-4c9d-83e0-71b786c7b58a.gif)
 ![call-lightning-demo-end](https://user-images.githubusercontent.com/32877348/137196819-f91e70d6-df57-4482-aae0-e4e65eaeb0f2.gif)
 
-### Spiritual Weapon
+# Spiritual Weapon
 - There must be an actor in your actors directory called "Spiritual Weapon", with an attack action already on the actor like shown below.
 
 
@@ -36,6 +36,6 @@ List of currently avaiable spells:
 ![spiritual-weapon-attack-details](https://user-images.githubusercontent.com/32877348/137159712-efb603e8-d6a2-4b42-a09d-1de381a52471.png)
 
 
-### Summon Creature (Functionally Tasha's Summons)
+# Summon Creature (Functionally Tasha's Summons)
 - This video explains the setup for this spell. You must have a folder of actors called "ASE-Summons" which must contain the actors that you wish to use for the summons.
 - When the spell is cast, a prompt will be displayed with the types defined previously. 
