@@ -4,6 +4,12 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 
 List of currently avaiable spells: 
 
+# Call Lightning
+![call-lightning-chat-cards](https://user-images.githubusercontent.com/32877348/137196365-853ddd79-7ddd-4d5f-b045-a4a3f8bfef6c.png)
+![call-lightning-dialog](https://user-images.githubusercontent.com/32877348/137193673-1a27238f-3869-48ff-b61b-c13a53ee4411.png)
+![call-lightning-demo-start](https://user-images.githubusercontent.com/32877348/137196373-48868d28-e341-4c9d-83e0-71b786c7b58a.gif)
+![call-lightning-demo-end](https://user-images.githubusercontent.com/32877348/137196819-f91e70d6-df57-4482-aae0-e4e65eaeb0f2.gif)
+
 # Darkness
 ![darkness-demo](https://user-images.githubusercontent.com/32877348/137188001-c6e00842-38d4-4f99-af21-38a5744c24e9.gif)
 
@@ -21,12 +27,6 @@ List of currently avaiable spells:
 
 # Thunder Step
 ![thunder-step](https://user-images.githubusercontent.com/32877348/137192646-fc4d788f-70c6-4a95-a67b-b7754679c98f.gif)
-
-# Call Lightning
-![call-lightning-chat-cards](https://user-images.githubusercontent.com/32877348/137196365-853ddd79-7ddd-4d5f-b045-a4a3f8bfef6c.png)
-![call-lightning-dialog](https://user-images.githubusercontent.com/32877348/137193673-1a27238f-3869-48ff-b61b-c13a53ee4411.png)
-![call-lightning-demo-start](https://user-images.githubusercontent.com/32877348/137196373-48868d28-e341-4c9d-83e0-71b786c7b58a.gif)
-![call-lightning-demo-end](https://user-images.githubusercontent.com/32877348/137196819-f91e70d6-df57-4482-aae0-e4e65eaeb0f2.gif)
 
 # Spiritual Weapon
 - There must be an actor in your actors directory called "Spiritual Weapon", with an attack action already on the actor like shown below.
