@@ -20,7 +20,7 @@ List of currently avaiable spells:
 ![sws-demo](https://user-images.githubusercontent.com/32877348/137191296-88113589-a903-46bb-bb72-03b781f8a4b2.gif)
 
 ### Thunder Step:
-
+![thunder-step](https://user-images.githubusercontent.com/32877348/137192646-fc4d788f-70c6-4a95-a67b-b7754679c98f.gif)
 
 ### Call Lightning:
 
