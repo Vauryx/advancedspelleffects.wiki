@@ -1,4 +1,3 @@
-## Currently available spells
 The currently available spells are outlined below. 
 
 There is a compendium that includes some of the spells pre-configured called "Advanced Spell Effects - MIDI Spells".
