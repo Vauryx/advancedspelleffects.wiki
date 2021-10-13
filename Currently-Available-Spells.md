@@ -5,7 +5,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 List of currently avaiable spells: 
 
 ### Darkness:
-
+![darkness-demo](https://user-images.githubusercontent.com/32877348/137188001-c6e00842-38d4-4f99-af21-38a5744c24e9.gif)
 
 ### Detect Magic:
 
