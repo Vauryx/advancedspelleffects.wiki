@@ -14,8 +14,10 @@ List of currently avaiable spells:
 - "Number of Walls" refers to how many walls to surround the cloud with **_per spell level_**. This means that with a value of 12, the spell will place 12 walls surrounding the fog cloud at level 1, 24 at level 2 etc...
 ![fogwall-dialog](https://user-images.githubusercontent.com/32877348/137188711-dab92f9e-e6da-4563-a77a-cbbbbbbb6624.png)
 ![fogwall-demo](https://user-images.githubusercontent.com/32877348/137189518-fbc8a6c7-a766-49cf-83cd-702562b3a8bd.gif)
-### Steel Wind Strike:
 
+### Steel Wind Strike:
+![sws-dialog](https://user-images.githubusercontent.com/32877348/137190366-ddd41459-7bb1-47c2-b29c-e8b67b45a597.png)
+![sws-demo](https://user-images.githubusercontent.com/32877348/137190376-93e39b98-8b71-4a04-ab48-862776b95c2b.gif)
 
 ### Thunder Step:
 
