@@ -2,8 +2,6 @@ The currently available spells are outlined below.
 
 There is a compendium that includes some of the spells pre-configured called "Advanced Spell Effects - MIDI Spells".
 
-List of currently avaiable spells: 
-
 # Call Lightning
 ![call-lightning-chat-cards](https://user-images.githubusercontent.com/32877348/137196365-853ddd79-7ddd-4d5f-b045-a4a3f8bfef6c.png)
 ![call-lightning-dialog](https://user-images.githubusercontent.com/32877348/137193673-1a27238f-3869-48ff-b61b-c13a53ee4411.png)
@@ -21,13 +19,6 @@ List of currently avaiable spells:
 ![fogwall-dialog](https://user-images.githubusercontent.com/32877348/137188711-dab92f9e-e6da-4563-a77a-cbbbbbbb6624.png)
 ![fogwall-demo](https://user-images.githubusercontent.com/32877348/137189518-fbc8a6c7-a766-49cf-83cd-702562b3a8bd.gif)
 
-# Steel Wind Strike
-![sws-dialog](https://user-images.githubusercontent.com/32877348/137190366-ddd41459-7bb1-47c2-b29c-e8b67b45a597.png)
-![sws-demo](https://user-images.githubusercontent.com/32877348/137191296-88113589-a903-46bb-bb72-03b781f8a4b2.gif)
-
-# Thunder Step
-![thunder-step](https://user-images.githubusercontent.com/32877348/137192646-fc4d788f-70c6-4a95-a67b-b7754679c98f.gif)
-
 # Spiritual Weapon
 - There must be an actor in your actors directory called "Spiritual Weapon", with an attack action already on the actor like shown below.
 
@@ -36,6 +27,10 @@ List of currently avaiable spells:
 ![spiritual-weapon-demo-summon](https://user-images.githubusercontent.com/32877348/137200923-e8d35afe-3d45-4975-8e3b-d1a95392ef38.gif)
 ![spiritual-weapon-demo-attack](https://user-images.githubusercontent.com/32877348/137200944-da12c9d6-8e34-4a40-a945-1db1da42e1b6.gif)
 
+# Steel Wind Strike
+![sws-dialog](https://user-images.githubusercontent.com/32877348/137190366-ddd41459-7bb1-47c2-b29c-e8b67b45a597.png)
+![sws-demo](https://user-images.githubusercontent.com/32877348/137191296-88113589-a903-46bb-bb72-03b781f8a4b2.gif)
+
 # Summon Creature (Functionally Tasha's Summons)
 - This video explains the setup for this spell. You must have a folder of actors called "ASE-Summons" which must contain the actors that you wish to use for the summons.
 - When the spell is cast, a prompt will be displayed with the types defined previously. 
@@ -43,3 +38,6 @@ List of currently avaiable spells:
 ![summon-creature-folder](https://user-images.githubusercontent.com/32877348/137201659-29796792-b71f-4a00-b266-f16897a8305e.png)
 ![summon-creature-dialog](https://user-images.githubusercontent.com/32877348/137201645-86a4fdd7-4341-4bfc-8887-19ff866c957e.png)
 ![summon-creature-demo](https://user-images.githubusercontent.com/32877348/137201688-1309b041-e8da-47ed-a172-e2e346b5380c.gif)
+
+# Thunder Step
+![thunder-step](https://user-images.githubusercontent.com/32877348/137192646-fc4d788f-70c6-4a95-a67b-b7754679c98f.gif)
