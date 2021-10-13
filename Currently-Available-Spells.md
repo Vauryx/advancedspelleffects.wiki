@@ -30,11 +30,10 @@ List of currently avaiable spells:
 
 # Spiritual Weapon
 - There must be an actor in your actors directory called "Spiritual Weapon", with an attack action already on the actor like shown below.
-
-
 ![spiritual-weapon-actor-abilites](https://user-images.githubusercontent.com/32877348/137159698-2050736b-5a47-4b43-af8a-8450638a0ed8.png)
 ![spiritual-weapon-attack-details](https://user-images.githubusercontent.com/32877348/137159712-efb603e8-d6a2-4b42-a09d-1de381a52471.png)
-
+![spiritual-weapon-demo-summon](https://user-images.githubusercontent.com/32877348/137200923-e8d35afe-3d45-4975-8e3b-d1a95392ef38.gif)
+![spiritual-weapon-demo-attack](https://user-images.githubusercontent.com/32877348/137200944-da12c9d6-8e34-4a40-a945-1db1da42e1b6.gif)
 
 # Summon Creature (Functionally Tasha's Summons)
 - This video explains the setup for this spell. You must have a folder of actors called "ASE-Summons" which must contain the actors that you wish to use for the summons.
