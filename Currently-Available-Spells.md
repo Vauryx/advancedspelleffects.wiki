@@ -11,9 +11,9 @@ List of currently avaiable spells:
 ![detect-magic-setup-demo](https://user-images.githubusercontent.com/32877348/137185627-3dbab25d-cc80-408e-ad6a-645e87b6d80f.gif)
 
 ### Fog Cloud:
-- "Number of Walls" refers to how many walls to surround the cloud with **_per spell level_**. This means that at 12 walls, the spell will place 12 walls surrounding the fog cloud at level 1, 24 at level 2 etc...
+- "Number of Walls" refers to how many walls to surround the cloud with **_per spell level_**. This means that with a value of 12, the spell will place 12 walls surrounding the fog cloud at level 1, 24 at level 2 etc...
 ![fogwall-dialog](https://user-images.githubusercontent.com/32877348/137188711-dab92f9e-e6da-4563-a77a-cbbbbbbb6624.png)
-
+![fogwall-demo](https://user-images.githubusercontent.com/32877348/137189518-fbc8a6c7-a766-49cf-83cd-702562b3a8bd.gif)
 ### Steel Wind Strike:
 
 
