@@ -17,7 +17,7 @@ List of currently avaiable spells:
 
 ### Steel Wind Strike:
 ![sws-dialog](https://user-images.githubusercontent.com/32877348/137190366-ddd41459-7bb1-47c2-b29c-e8b67b45a597.png)
-![sws-demo](https://user-images.githubusercontent.com/32877348/137190376-93e39b98-8b71-4a04-ab48-862776b95c2b.gif)
+![sws-demo](https://user-images.githubusercontent.com/32877348/137191296-88113589-a903-46bb-bb72-03b781f8a4b2.gif)
 
 ### Thunder Step:
 
