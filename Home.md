@@ -19,8 +19,8 @@ Eligible spells will display an "ASE" tab at the top of the item - this can be u
 - Make sure the name of the spell is exactly correct or the "ASE" tab will not be visible.
 - CONVERTING THE SPELL WILL CHANGE CERTAIN DATA ON THE ITEM ITSELF - ONLY CONVERT A SPELL THAT YOU DO NOT CARE ABOUT BEING OVERWRITTEN
 
-![ASE-Button-Highlight](https://user-images.githubusercontent.com/32877348/137186476-a4e0aa63-0bd1-4c7d-ba37-33e84ad3d7db.png)
 ![ASE-Dialog-Screen](https://user-images.githubusercontent.com/32877348/137186505-364e6370-1791-4aca-b369-ea6a5b10db6c.png)
+![ASE-Button-Highlight](https://user-images.githubusercontent.com/32877348/137186476-a4e0aa63-0bd1-4c7d-ba37-33e84ad3d7db.png)
 ![ASE-dialog-example](https://user-images.githubusercontent.com/32877348/137186494-0623a5c5-4b99-4a5a-ad63-17f4db143a30.png)
 
 ![detect-magic-setup-demo](https://user-images.githubusercontent.com/32877348/137185627-3dbab25d-cc80-408e-ad6a-645e87b6d80f.gif)
