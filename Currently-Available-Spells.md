@@ -2,6 +2,10 @@ The currently available spells are outlined below.
 
 There is a compendium that includes some of the spells pre-configured called "Advanced Spell Effects - MIDI Spells".
 
+# Animate Dead
+![animate-dead-settings](https://user-images.githubusercontent.com/32877348/137574620-aa562d2b-0dbb-419e-a413-0c1c98a2f85a.png)
+![animate-dead-demo](https://user-images.githubusercontent.com/32877348/137574627-41fd7b30-9e2a-49e9-93d0-593f6bfac82a.gif)
+
 # Call Lightning
 ![call-lightning-chat-cards](https://user-images.githubusercontent.com/32877348/137196365-853ddd79-7ddd-4d5f-b045-a4a3f8bfef6c.png)
 ![call-lightning-dialog](https://user-images.githubusercontent.com/32877348/137193673-1a27238f-3869-48ff-b61b-c13a53ee4411.png)
