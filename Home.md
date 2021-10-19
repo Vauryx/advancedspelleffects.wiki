@@ -9,7 +9,6 @@ This module requires the following modules to fully function
 - Sequencer
 - Warpgate
 - MIDI-QOL
-- Advanced Macros
 - SocketLib
 - Tagger
 
