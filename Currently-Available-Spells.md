@@ -36,7 +36,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![fogwall-demo](https://user-images.githubusercontent.com/32877348/137189518-fbc8a6c7-a766-49cf-83cd-702562b3a8bd.gif)
 
 # Spiritual Weapon
-- There must be an actor in your actors directory called "Spiritual Weapon", with an action named 'attack' already on the actor like shown below.
+- There must be an actor in your actors directory called "Spiritual Weapon", with an action named 'Attack' already on the actor like shown below.
 
 ![spiritual-weapon-actor-abilites](https://user-images.githubusercontent.com/32877348/137159698-2050736b-5a47-4b43-af8a-8450638a0ed8.png)
 ![spiritual-weapon-attack-details](https://user-images.githubusercontent.com/32877348/137159712-efb603e8-d6a2-4b42-a09d-1de381a52471.png)
