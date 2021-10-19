@@ -35,13 +35,16 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![sws-dialog](https://user-images.githubusercontent.com/32877348/137190366-ddd41459-7bb1-47c2-b29c-e8b67b45a597.png)
 ![sws-demo](https://user-images.githubusercontent.com/32877348/137191296-88113589-a903-46bb-bb72-03b781f8a4b2.gif)
 
-# Summon Creature (Functionally Tasha's Summons)
-- This video explains the setup for this spell. You must have a folder of actors called "ASE-Summons" which must contain the actors that you wish to use for the summons.
+# Summon Creature
+- Any spell with "Summon" in the name is eligible.
+- You must have a folder of actors called "ASE-Summons" which must contain the actors that you wish to use for the summons.
+- What can be summoned is set in the ASE settings for the spell.
 - When the spell is cast, a prompt will be displayed with the types defined previously. 
 
+![summon-creature-settings](https://user-images.githubusercontent.com/32877348/137860669-6949b85e-b36a-48d2-8461-7a130a43a0cb.png)
 ![summon-creature-folder](https://user-images.githubusercontent.com/32877348/137201659-29796792-b71f-4a00-b266-f16897a8305e.png)
-![summon-creature-dialog](https://user-images.githubusercontent.com/32877348/137201645-86a4fdd7-4341-4bfc-8887-19ff866c957e.png)
-![summon-creature-demo](https://user-images.githubusercontent.com/32877348/137201688-1309b041-e8da-47ed-a172-e2e346b5380c.gif)
+
+![summon-creature-demo](https://user-images.githubusercontent.com/32877348/137860726-30ceb7f7-c222-455c-bd12-71a912c2bf9e.gif)
 
 # Thunder Step
 ![thunder-step](https://user-images.githubusercontent.com/32877348/137192646-fc4d788f-70c6-4a95-a67b-b7754679c98f.gif)
