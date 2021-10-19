@@ -18,6 +18,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 # Detect Magic
 - For something to be detected as magical and display a rune, a "magical" tag as well as a "school" tag must be set at minimum. 
 - An extra "color" tag can be set to control what color rune to display on the object as shown below.
+- The rune will be displayed only for the caster, and only for as long as the caster remains within range of the object.
 ![detect-magic-tile-settings](https://user-images.githubusercontent.com/32877348/137861967-c3381ed3-7da6-45f0-b4d6-ea2c9017068a.png)
 ![detect-magic-setup-demo](https://user-images.githubusercontent.com/32877348/137185627-3dbab25d-cc80-408e-ad6a-645e87b6d80f.gif)
 
