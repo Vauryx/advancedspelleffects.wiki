@@ -18,6 +18,9 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![call-lightning-demo-end](https://user-images.githubusercontent.com/32877348/137196819-f91e70d6-df57-4482-aae0-e4e65eaeb0f2.gif)
 
 # Darkness
+- The cloud of Darkness is placed as an _**Overhead**_ tile. This tile is surrounded by walls that will automatically move with the tile when it is moved.
+- The walls are updated when the Darkness tile is placed down, they will not 'drag' with the tile.
+- The Darkness tile can be attached to tokens using token-attacher to allow it to move with a player
 ![darkness-demo](https://user-images.githubusercontent.com/32877348/137188001-c6e00842-38d4-4f99-af21-38a5744c24e9.gif)
 
 # Detect Magic
