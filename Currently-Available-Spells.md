@@ -21,6 +21,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 - The cloud of Darkness is placed as an _**Overhead**_ tile. This tile is surrounded by walls that will automatically move with the tile when it is moved.
 - The walls are updated when the Darkness tile is placed down, they will not 'drag' with the tile.
 - The Darkness tile can be attached to tokens using token-attacher to allow it to move with a player
+- If the tile is not automatically removed with concentration for some reason, then deleting the _**Overhead**_ tile will delete the walls alongside the tile itself for easy cleanup.
 ![darkness-demo](https://user-images.githubusercontent.com/32877348/137188001-c6e00842-38d4-4f99-af21-38a5744c24e9.gif)
 
 # Detect Magic
@@ -32,6 +33,8 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 
 # Fog Cloud
 - "Number of Walls" refers to how many walls to surround the cloud with **_per spell level_**. This means that with a value of 12, the spell will place 12 walls surrounding the fog cloud at level 1, 24 at level 2 etc...
+- The cloud is placed as an _**Overhead**_ tile. This tile is surrounded by walls that will automatically move with the tile when it is moved.
+- If the tile is not automatically removed with concentration for some reason, then deleting the _**Overhead**_ tile will delete the walls alongside the tile itself for easy cleanup.
 ![fogwall-dialog](https://user-images.githubusercontent.com/32877348/137188711-dab92f9e-e6da-4563-a77a-cbbbbbbb6624.png)
 ![fogwall-demo](https://user-images.githubusercontent.com/32877348/137189518-fbc8a6c7-a766-49cf-83cd-702562b3a8bd.gif)
 
