@@ -63,7 +63,8 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 
 ![summon-creature-settings](https://user-images.githubusercontent.com/32877348/137860669-6949b85e-b36a-48d2-8461-7a130a43a0cb.png)
 ![summon-creature-folder](https://user-images.githubusercontent.com/32877348/137201659-29796792-b71f-4a00-b266-f16897a8305e.png)
-
+- Example Actor setup provided by MrPotatoZed
+![beastial-spirit-actor-example](https://user-images.githubusercontent.com/32877348/138179600-a147b8da-3b40-454e-8d43-fa5121fcfa5f.png)
 ![summon-creature-demo](https://user-images.githubusercontent.com/32877348/137860726-30ceb7f7-c222-455c-bd12-71a912c2bf9e.gif)
 
 # Thunder Step
