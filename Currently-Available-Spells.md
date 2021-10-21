@@ -69,3 +69,10 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 
 # Thunder Step
 ![thunder-step](https://user-images.githubusercontent.com/32877348/137192646-fc4d788f-70c6-4a95-a67b-b7754679c98f.gif)
+
+#Witch Bolt
+- The continuous stream will break and the spell will end if the caster and target are more than 30ft away.
+- Each turn, the caster _**and**_ the GM will get a prompt to activate the witch bolt
+![witch-bolt-settings](https://user-images.githubusercontent.com/32877348/138226734-db20cacb-b996-47f6-9bb3-f9521ecd24d5.png)
+![witch-bolt-demo-a](https://user-images.githubusercontent.com/32877348/138227063-f86d210f-89c4-4fd1-8e9e-80470326529d.gif)
+![witch-bolt-demo-B](https://user-images.githubusercontent.com/32877348/138227096-61f97c52-1e5f-4af4-a9cc-275b6181e405.gif)
