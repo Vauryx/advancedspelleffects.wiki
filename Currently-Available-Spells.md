@@ -58,7 +58,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 - When the spell is cast, a prompt will be displayed with the types defined previously.
 - OPTIONAL: A 'Use Tasha's Scaling' option is available to scale HP, AC, Attack and Damage bonuses with spell level
     *  The specific bonus is auto-matched with the Tasha's summon spell names
-    *  The AC formula on the actor being summoned should be set to '@attributes.ac.flat'
+    *  The AC bonus is applied as an 'Active Effect' on the summoned actor
     *  The attack and damage bonuses are applied as universal bonuses on the summoned actor
 
 ![summon-creature-settings](https://user-images.githubusercontent.com/32877348/137860669-6949b85e-b36a-48d2-8461-7a130a43a0cb.png)
