@@ -72,7 +72,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 
 # Witch Bolt
 - The continuous stream will break and the spell will end if the caster and target are more than 30ft away.
-- Each turn, the caster _**and**_ the GM will get a prompt to activate the witch bolt.
+- Each turn, _**only**_ the owner of the caster will get a prompt to activate the witch bolt. This will be the GM for NPC tokens, and _**only**_ players for player owned tokens.
 
 ![witch-bolt-settings](https://user-images.githubusercontent.com/32877348/138226734-db20cacb-b996-47f6-9bb3-f9521ecd24d5.png)
 ![witch-bolt-demo-a](https://user-images.githubusercontent.com/32877348/138227063-f86d210f-89c4-4fd1-8e9e-80470326529d.gif)
