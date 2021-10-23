@@ -8,7 +8,6 @@ This module requires the following modules to fully function
 - JB2A (Patreon Version)
 - Sequencer
 - Warpgate
-- MIDI-QOL
 - SocketLib
 - Tagger
 
