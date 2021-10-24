@@ -70,6 +70,12 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 # Thunder Step
 ![thunder-step](https://user-images.githubusercontent.com/32877348/137192646-fc4d788f-70c6-4a95-a67b-b7754679c98f.gif)
 
+# Vampiric Touch
+- Adds an 'At-Will' spell to the caster's sheet called "Vampiric Touch (Attack)" that can be used to activate the effect on each turn.
+
+![vampiric-touch-settings](https://user-images.githubusercontent.com/32877348/138579468-cdd27e6d-2e47-4562-ad74-edc4115a4c1b.png)
+![vampiric-touch-demo](https://user-images.githubusercontent.com/32877348/138579473-f5dcefd9-4a90-4108-ab53-f8dfa0a2a940.gif)
+
 # Witch Bolt
 - The continuous stream will break and the spell will end if the caster and target are more than 30ft away.
 - Each turn, _**only**_ the owner of the caster will get a prompt to activate the witch bolt. This will be the GM for NPC tokens, and _**only**_ players for player owned tokens.
