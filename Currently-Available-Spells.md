@@ -72,7 +72,8 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 
 # Vampiric Touch
 - Adds an 'At-Will' spell to the caster's sheet called "Vampiric Touch (Attack)" that can be used to activate the effect on each turn.
-- With MIDI enabled HP will be restored automatically 
+- With MIDI enabled HP will be restored automatically. 
+
 ![vampiric-touch-settings](https://user-images.githubusercontent.com/32877348/138579468-cdd27e6d-2e47-4562-ad74-edc4115a4c1b.png)
 ![vampiric-touch-demo](https://user-images.githubusercontent.com/32877348/138579473-f5dcefd9-4a90-4108-ab53-f8dfa0a2a940.gif)
 
