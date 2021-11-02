@@ -37,6 +37,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 - The caster will enter a special 'Targeting' mode as long as the target selection dialog is open.
 - In Targeting mode, target a token to assign a beam to it. Click 'Done' to launch all beams at the assigned targets.
 - Click the '-' button to remove a beam.
+
 ![eldritch-blast-settings](https://user-images.githubusercontent.com/32877348/139912261-cd60249f-cb11-4a4b-9526-c723a6128cc4.png)
 ![eldritch-blast-demo-A](https://user-images.githubusercontent.com/32877348/139937818-a08a01f8-e0fa-4d40-a5a5-90fca88c1492.gif)
 ![eldritch-blast-demo-B](https://user-images.githubusercontent.com/32877348/139937841-d2516dfd-e698-469d-b0a1-a3f5a4823732.gif)
@@ -45,6 +46,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 - "Number of Walls" refers to how many walls to surround the cloud with **_per spell level_**. This means that with a value of 12, the spell will place 12 walls surrounding the fog cloud at level 1, 24 at level 2 etc...
 - The cloud is placed as an _**Overhead**_ tile. This tile is surrounded by walls that will automatically move with the tile when it is moved.
 - If the tile is not automatically removed with concentration for some reason, then deleting the _**Overhead**_ tile will delete the walls alongside the tile itself for easy cleanup.
+
 ![fogwall-dialog](https://user-images.githubusercontent.com/32877348/137188711-dab92f9e-e6da-4563-a77a-cbbbbbbb6624.png)
 ![fogwall-demo](https://user-images.githubusercontent.com/32877348/137189518-fbc8a6c7-a766-49cf-83cd-702562b3a8bd.gif)
 
@@ -52,6 +54,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 - The caster will enter a special 'Targeting' mode as long as the target selection dialog is open.
 - In Targeting mode, target a token to assign a dart to it. Click 'Done' to launch all darts at the assigned targets.
 - Click the '-' button to remove a dart.
+
 ![magic-missile-settings](https://user-images.githubusercontent.com/32877348/139938416-7609bf1e-afbd-46c6-9e56-989d9805f9b9.png)
 ![magic-missile-demo](https://user-images.githubusercontent.com/32877348/139938457-0a17fa3c-e7ac-4933-af34-f42b23afe8ec.gif)
 
@@ -59,6 +62,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 - The caster will enter a special 'Targeting' mode as long as the target selection dialog is open.
 - In Targeting mode, target a token to assign a ray to it. Click 'Done' to launch all rays at the assigned targets.
 - Click the '-' button to remove a ray.
+
 ![scorching-ray-settings](https://user-images.githubusercontent.com/32877348/139938967-c9085924-84cd-438f-8d60-3977d4e437c5.png)
 ![scorching-ray-demo](https://user-images.githubusercontent.com/32877348/139939004-1d55e877-89a7-486b-bdd8-c0660a3cfe15.gif)
 
