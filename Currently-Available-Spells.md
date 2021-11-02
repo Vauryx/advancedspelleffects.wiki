@@ -13,6 +13,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 # Call Lightning
 - The prompt to call down a bolt will only be displayed every turn for a player that cast the spell, not the GM (to avoid getting annoying having the prompt come up for both the GM and the player every turn)
 - The Storm Cloud is placed as an _**Overhead**_ tile.
+
 ![call-lightning-chat-cards](https://user-images.githubusercontent.com/32877348/137196365-853ddd79-7ddd-4d5f-b045-a4a3f8bfef6c.png)
 ![call-lightning-dialog](https://user-images.githubusercontent.com/32877348/137193673-1a27238f-3869-48ff-b61b-c13a53ee4411.png)
 ![call-lightning-demo-start](https://user-images.githubusercontent.com/32877348/137196373-48868d28-e341-4c9d-83e0-71b786c7b58a.gif)
