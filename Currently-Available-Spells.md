@@ -5,7 +5,6 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 # Animate Dead
 - This spell detects tokens in range of the caster with 0 hp to convert to a zombie or skeletal minion.
 - You must have a folder of actors called "ASE-Summons" which must contain the Zombie or Skeleton actors that you wish to raise.
-
 ![summon-creature-folder](https://user-images.githubusercontent.com/32877348/137201659-29796792-b71f-4a00-b266-f16897a8305e.png)
 ![animate-dead-settings](https://user-images.githubusercontent.com/32877348/137574620-aa562d2b-0dbb-419e-a413-0c1c98a2f85a.png)
 ![animate-dead-demov2](https://user-images.githubusercontent.com/32877348/137574840-67bec1e0-3c53-4a3f-9784-6e30434418a7.gif)
