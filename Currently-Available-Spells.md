@@ -35,8 +35,10 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 
 # Eldritch Blast
 - The caster will enter a special 'Targeting' mode as long as the target selection dialog is open.
-- In Targeting mode, target a token to assign a beam to it. Click 'Done' to launch all beams at the assigned targets.
-- Click the '-' button to remove a beam.
+- In Targeting mode, left-click on a token to assign a beam to it. 
+- alt+left-click to add beam with advantage, ctrl+left-click to add it with disadvantage
+- Right-click on a token, or click the '-' button next to it in the dialog to remove a beam
+- Click 'Done' to launch all beams at the assigned targets
 
 ![eldritch-blast-settings](https://user-images.githubusercontent.com/32877348/139912261-cd60249f-cb11-4a4b-9526-c723a6128cc4.png)
 ![eldritch-blast-demo-A](https://user-images.githubusercontent.com/32877348/139937818-a08a01f8-e0fa-4d40-a5a5-90fca88c1492.gif)
@@ -52,16 +54,20 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 
 # Magic Missile
 - The caster will enter a special 'Targeting' mode as long as the target selection dialog is open.
-- In Targeting mode, target a token to assign a dart to it. Click 'Done' to launch all darts at the assigned targets.
-- Click the '-' button to remove a dart.
+- In Targeting mode, left-click on a token to assign a dart to it. 
+- alt+left-click to add dart with advantage, ctrl+left-click to add it with disadvantage
+- Right-click on a token, or click the '-' button next to it in the dialog to remove a dart 
+- Click 'Done' to launch all darts at the assigned targets
 
 ![magic-missile-settings](https://user-images.githubusercontent.com/32877348/139938416-7609bf1e-afbd-46c6-9e56-989d9805f9b9.png)
 ![magic-missile-demo](https://user-images.githubusercontent.com/32877348/139938457-0a17fa3c-e7ac-4933-af34-f42b23afe8ec.gif)
 
 # Scorching Ray
 - The caster will enter a special 'Targeting' mode as long as the target selection dialog is open.
-- In Targeting mode, target a token to assign a ray to it. Click 'Done' to launch all rays at the assigned targets.
-- Click the '-' button to remove a ray.
+- In Targeting mode, left-click on a token to assign a ray to it. 
+- alt+left-click to add ray with advantage, ctrl+left-click to add it with disadvantage
+- Right-click on a token, or click the '-' button next to it in the dialog to remove a ray
+- Click 'Done' to launch all rays at the assigned targets
 
 ![scorching-ray-settings](https://user-images.githubusercontent.com/32877348/139938967-c9085924-84cd-438f-8d60-3977d4e437c5.png)
 ![scorching-ray-demo](https://user-images.githubusercontent.com/32877348/139939004-1d55e877-89a7-486b-bdd8-c0660a3cfe15.gif)
