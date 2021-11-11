@@ -62,6 +62,15 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![magic-missile-settings](https://user-images.githubusercontent.com/32877348/139938416-7609bf1e-afbd-46c6-9e56-989d9805f9b9.png)
 ![magic-missile-demo](https://user-images.githubusercontent.com/32877348/139938457-0a17fa3c-e7ac-4933-af34-f42b23afe8ec.gif)
 
+# Moonbeam
+- Adds an 'At-Will' spell to the caster's spellbook called "Move Moonbeam" that can be used to move the beam.
+- If a 'Loop' Sound is set in the settings, the sound will follow the beam
+- The beam will automatically roll saving throws and damage when a token enters its space for the first time until it has a turn again, or if it starts its turn in its space
+
+![moonbeam-demo-A](https://user-images.githubusercontent.com/32877348/141222108-22b65e77-a465-405e-85d5-c4c951086a8a.gif)
+![moonbeam-demo-B](https://user-images.githubusercontent.com/32877348/141222121-511e9f20-d16a-4558-942b-353dbc844703.gif)
+![moonbeam-demo-C](https://user-images.githubusercontent.com/32877348/141222097-d38e3b7d-52f9-4531-8347-324ee9068399.gif)
+
 # Scorching Ray
 - The caster will enter a special 'Targeting' mode as long as the target selection dialog is open.
 - In Targeting mode, left-click on a token to assign a ray to it. 
