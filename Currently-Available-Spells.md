@@ -19,6 +19,11 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![call-lightning-demo-start](https://user-images.githubusercontent.com/32877348/137196373-48868d28-e341-4c9d-83e0-71b786c7b58a.gif)
 ![call-lightning-demo-end](https://user-images.githubusercontent.com/32877348/137196819-f91e70d6-df57-4482-aae0-e4e65eaeb0f2.gif)
 
+# Chain Lightning
+- Select primary target before casting the spell, a prompt will be shown to select secondary targets after cast 
+- The delay in animation settings page refers to the random delay between each secondary bolt and the primary bolt. Each bolt will pick a delay at random in the range specified
+![chain-lightning-demo](https://user-images.githubusercontent.com/32877348/141662352-4d909331-5cd0-43e7-ab6f-4cd5624f97ab.gif)
+
 # Darkness
 - The cloud of Darkness is placed as an _**Overhead**_ tile. This tile is surrounded by walls that will automatically move with the tile when it is moved.
 - The walls are updated when the Darkness tile is placed down, they will not 'drag' with the tile.
