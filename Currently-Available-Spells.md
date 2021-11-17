@@ -67,6 +67,13 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![magic-missile-settings](https://user-images.githubusercontent.com/32877348/139938416-7609bf1e-afbd-46c6-9e56-989d9805f9b9.png)
 ![magic-missile-demo](https://user-images.githubusercontent.com/32877348/139938457-0a17fa3c-e7ac-4933-af34-f42b23afe8ec.gif)
 
+# Mirror Image
+- Creates 3 mirror images that stick to the caster
+- While any of the images remain (and MIDI-QOL is enabled), any melee or ranged weapon/spell attack made against the caster will be automatically redirected to the image according the mirror image roll (also rolled automatically)
+- Images can be removed manually via the Sequencer Effect Player
+![Mirror-Image-demo-A](https://user-images.githubusercontent.com/32877348/142117910-c4370ecf-65fd-4a0d-b0c0-27a96ab009ab.gif)
+![Mirror-Image-Demo-B](https://user-images.githubusercontent.com/32877348/142118145-9c3edf81-fa9d-4d42-b5e1-cf54f73d486d.gif)
+
 # Moonbeam
 - Adds an 'At-Will' spell to the caster's spellbook called "Move Moonbeam" that can be used to move the beam.
 - If a 'Loop' Sound is set in the settings, the sound will follow the beam
