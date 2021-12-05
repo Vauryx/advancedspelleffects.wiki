@@ -94,10 +94,9 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![scorching-ray-demo](https://user-images.githubusercontent.com/32877348/139939004-1d55e877-89a7-486b-bdd8-c0660a3cfe15.gif)
 
 # Spiritual Weapon
-- There must be an actor in your actors directory called "Spiritual Weapon", with an action named 'Attack' already on the actor like shown below.
+- There must be an actor in your actors directory called "Spiritual Weapon".
 
 ![spiritual-weapon-actor-abilites](https://user-images.githubusercontent.com/32877348/137159698-2050736b-5a47-4b43-af8a-8450638a0ed8.png)
-![spiritual-weapon-attack-details](https://user-images.githubusercontent.com/32877348/137159712-efb603e8-d6a2-4b42-a09d-1de381a52471.png)
 ![spiritual-weapon-demo-summon](https://user-images.githubusercontent.com/32877348/137200923-e8d35afe-3d45-4975-8e3b-d1a95392ef38.gif)
 ![spiritual-weapon-demo-attack](https://user-images.githubusercontent.com/32877348/137200944-da12c9d6-8e34-4a40-a945-1db1da42e1b6.gif)
 
