@@ -137,3 +137,13 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![witch-bolt-settings](https://user-images.githubusercontent.com/32877348/138226734-db20cacb-b996-47f6-9bb3-f9521ecd24d5.png)
 ![witch-bolt-demo-a](https://user-images.githubusercontent.com/32877348/138227063-f86d210f-89c4-4fd1-8e9e-80470326529d.gif)
 ![witch-bolt-demo-B](https://user-images.githubusercontent.com/32877348/138227096-61f97c52-1e5f-4af4-a9cc-275b6181e405.gif)
+
+# Wall of Force
+- There are options for premade shapes, as well as manual placement.
+- When placing the panels manually, move the mouse around to see the eligible spots you can place the next panel at.
+- There are template override settings in the module settings that apply to the templates set by this spell
+
+![WoF_Settings](https://user-images.githubusercontent.com/32877348/151714356-d51f36e8-adc8-49a3-bc57-3b780dc6661d.png)
+![image](https://user-images.githubusercontent.com/32877348/151714425-2753fe45-814a-407e-9c32-e343da35778e.png)
+![Wall-of-Force-Demo-A](https://user-images.githubusercontent.com/32877348/151714304-7dbda34a-875e-4896-a876-92d22b5f439b.gif)
+![Wall-of-Force-Demo-B](https://user-images.githubusercontent.com/32877348/151714360-7656a4bc-fcbf-4c81-8d8b-b98b2f532a03.gif)
