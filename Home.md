@@ -10,7 +10,7 @@ This module requires the following modules to fully function
 - Warpgate
 - SocketLib
 - Tagger
-(OPTIONAL: MIDI-QOL can be installed and activated to automate certain things like damage applciation. If MIDI is enabled, concentration will need to be automated by it for concentration integration to work.)
+- (OPTIONAL: MIDI-QOL can be installed and activated to automate certain things like damage applciation. If MIDI is enabled, concentration will need to be automated by it for concentration integration to work.)
 
 ## Usage Instructions
 Items will display an "ASE" tab at the top of the item - this can be used to convert a spell to an ASE spell like shown in the example video below.
