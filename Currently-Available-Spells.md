@@ -24,6 +24,11 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 - The delay in animation settings page refers to the random delay between each secondary bolt and the primary bolt. Each bolt will pick a delay at random in the range specified
 ![chain-lightning-demo](https://user-images.githubusercontent.com/32877348/141662352-4d909331-5cd0-43e7-ab6f-4cd5624f97ab.gif)
 
+# Chaos Bolt
+- Select primary target before casting the spell, a prompt will be shown to select a secondary target if appropriate
+![Chaos-Bolt-Demo-A](https://user-images.githubusercontent.com/32877348/162599099-6207b769-0cbd-4e67-b163-6c7cc1b5a70c.gif)
+![Chaos-Bolt-Demo-B](https://user-images.githubusercontent.com/32877348/162599101-e8fbd2a5-3192-48e1-b6d7-c5e4700a35e9.gif)
+
 # Darkness
 - The cloud of Darkness is placed as an _**Overhead**_ tile. This tile is surrounded by walls that will automatically move with the tile when it is moved.
 - The walls are updated when the Darkness tile is placed down, they will not 'drag' with the tile.
