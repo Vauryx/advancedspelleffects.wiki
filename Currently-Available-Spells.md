@@ -36,12 +36,28 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 - If the tile is not automatically removed with concentration for some reason, then deleting the _**Overhead**_ tile will delete the walls alongside the tile itself for easy cleanup.
 ![darkness-demo](https://user-images.githubusercontent.com/32877348/137188001-c6e00842-38d4-4f99-af21-38a5744c24e9.gif)
 
-# Detect Magic
+# Detect Magic (DEPRECATED - CURRENTLY SUPPORTED BUT WILL BE REMOVED. SEE DETECT STUFF BELOW)
 - For something to be detected as magical and display a rune, a "magical" tag as well as a "school" tag must be set at minimum. 
 - An extra "color" tag can be set to control what color rune to display on the object as shown below.
 - The rune will be displayed only for the caster, and only for as long as the caster remains within range of the object.
 ![detect-magic-tile-settings](https://user-images.githubusercontent.com/32877348/137861967-c3381ed3-7da6-45f0-b4d6-ea2c9017068a.png)
 ![detect-magic-setup-demo](https://user-images.githubusercontent.com/32877348/137185627-3dbab25d-cc80-408e-ad6a-645e87b6d80f.gif)
+
+# Detect Stuff
+- A general purpose 'Detect Magic' style spell
+- For something to be detected and display an effect, a "ase-detect" tag must be set along side any other relevant tags (using Tagger)
+- There are presets available for "Detect Magic", "Detect Good and Evil", and "Detect Poison and Disease". 
+- For "Detect Magic", any spell school can be used as a tag as well as a color tag to control what color rune will be displayed
+- For "Detect Evil and Good", the relevant tags are "evil" and "good"
+- For "Detect Poison and Disease", the relevant tags are "poison" and "disease"
+- Animations for both "Detect Evil and Good" as well as "Detect Poison and Disease" can be set in the "Animations Settings" tab. 
+- Custom tags and their corresponding effects can be defined in the settings. 
+- For Custom tags, the effect field MUST contain a JB2A Sequencer DB path. These tags will be used if the "Detect Type" is set to "Custom"
+
+![detect-stuff-screen-A](https://user-images.githubusercontent.com/32877348/162688616-1f7aa008-6d3c-49d1-99fd-e983f943eab6.png)
+![detect-stuff-screen-B](https://user-images.githubusercontent.com/32877348/162688619-42bedf0b-dada-43d6-94e4-628455dfe46b.png)
+![detect-stuff-demo-A](https://user-images.githubusercontent.com/32877348/162688599-efcc82ef-6994-4c4b-921f-efdbcb291dd6.gif)
+![detect-stuff-demo-B](https://user-images.githubusercontent.com/32877348/162688610-07e1ac5c-e1a2-44bc-9d39-7f8ac66bc1d1.gif)
 
 # Eldritch Blast
 - The caster will enter a special 'Targeting' mode as long as the target selection dialog is open.
