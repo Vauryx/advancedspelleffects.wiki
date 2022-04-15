@@ -151,6 +151,13 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![vampiric-touch-settings](https://user-images.githubusercontent.com/32877348/138579468-cdd27e6d-2e47-4562-ad74-edc4115a4c1b.png)
 ![vampiric-touch-demo](https://user-images.githubusercontent.com/32877348/138579473-f5dcefd9-4a90-4108-ab53-f8dfa0a2a940.gif)
 
+# Vicious Mockery
+- Most effect text settings can be controlled from the settings
+
+![vMockery-Screen-A](https://user-images.githubusercontent.com/32877348/163518294-62de88b2-05e8-43af-a78e-005b0f724125.png)
+![vMockery-Screen-B](https://user-images.githubusercontent.com/32877348/163518295-122dd793-4664-4831-8377-81a004a35b02.png)
+![vMockery-demo-b](https://user-images.githubusercontent.com/32877348/163518291-1d5820cd-12ea-4206-8c44-b8ae2d493eb6.gif)
+
 # Witch Bolt
 - The continuous stream will break and the spell will end if the caster and target are more than 30ft away.
 - Each turn, _**only**_ the owner of the caster will get a prompt to activate the witch bolt. This will be the GM for NPC tokens, and _**only**_ players for player owned tokens.
