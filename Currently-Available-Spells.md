@@ -166,7 +166,25 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![witch-bolt-demo-a](https://user-images.githubusercontent.com/32877348/138227063-f86d210f-89c4-4fd1-8e9e-80470326529d.gif)
 ![witch-bolt-demo-B](https://user-images.githubusercontent.com/32877348/138227096-61f97c52-1e5f-4af4-a9cc-275b6181e405.gif)
 
-# Wall of Force
+# Walls (Wall of Fire/Wall of Force)
+- Currently only Wall of Fire and Wall of Force are available, though others will be added.
+- Select which wall spell to use in the settings
+- There are template override settings in the module settings that apply to the templates set by these spells
+## Wall of Force: 
+ - When placing panels, move the mouse around to see the eligible spots you can place the next panel at.
+ - Walls will be added automatically to vertical panels and the dome/sphere shape
+## Wall of Fire:
+- Caster will be prompted to select a side of the wall to do damage at end of turn
+- IF MIDI IS ENABLED: damage will be done automatically if the conditions for the Wall of Fire are met (Touching the wall (moving onto it, or through it) or being in range on the correct side when ending a turn)
+
+![wallSpell-fire-settings](https://user-images.githubusercontent.com/32877348/163764313-6bb0b6e4-a9c9-4ffd-8b1b-32985bd7cb25.png)
+![wallSpell-force-settings](https://user-images.githubusercontent.com/32877348/163764315-408f43d3-e2d2-4116-9ab7-4b9213817582.png)
+![wallSpell-fire-ring-outside-demo](https://user-images.githubusercontent.com/32877348/163764310-e3fa9c52-1a11-4b30-99bf-6c6d7c8eee50.gif)
+![wallSpell-fire-ring-inside-demo](https://user-images.githubusercontent.com/32877348/163764298-fa6082fb-96fb-49fa-ad12-dcb1e06518ab.gif)
+![wallSpell-fire-horizontal-line-demo](https://user-images.githubusercontent.com/32877348/163765019-46b51f25-63da-4698-a5f9-95c8be0a8259.gif)
+![wallSpell-fire-diagonal-line-demo](https://user-images.githubusercontent.com/32877348/163764283-55d9d4c9-3a79-4ecd-9abe-a4b140e69482.gif)
+
+# Wall of Force (DEPRECATED - CURRENTLY SUPPORTED BUT WILL BE REMOVED. SEE WALLS ABOVE)
 - There are options for premade shapes, as well as manual placement.
 - When placing the panels manually, move the mouse around to see the eligible spots you can place the next panel at.
 - There are template override settings in the module settings that apply to the templates set by this spell
