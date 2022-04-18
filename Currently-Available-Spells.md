@@ -166,7 +166,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![witch-bolt-demo-a](https://user-images.githubusercontent.com/32877348/138227063-f86d210f-89c4-4fd1-8e9e-80470326529d.gif)
 ![witch-bolt-demo-B](https://user-images.githubusercontent.com/32877348/138227096-61f97c52-1e5f-4af4-a9cc-275b6181e405.gif)
 
-# Walls (Wall of Fire/Wall of Force)
+# Wall ofs
 - Currently only Wall of Fire and Wall of Force are available, though others will be added.
 - Select which wall spell to use in the settings
 - There are template override settings in the module settings that apply to the templates set by these spells
