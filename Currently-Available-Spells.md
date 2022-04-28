@@ -126,7 +126,6 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 ![sws-demo](https://user-images.githubusercontent.com/32877348/137191296-88113589-a903-46bb-bb72-03b781f8a4b2.gif)
 
 # Summon Anything
-- Any spell with "Summon" in the name is eligible.
 - You must have a folder of actors called "ASE-Summons" which must contain the actors that you wish to use for the summons.
 - What can be summoned is set in the ASE settings for the spell.
 - When the spell is cast, a prompt will be displayed with the types defined previously.
