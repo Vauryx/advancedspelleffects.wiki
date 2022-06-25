@@ -51,8 +51,7 @@ There is a compendium that includes some of the spells pre-configured called "Ad
 - For "Detect Evil and Good", the relevant tags are "evil" and "good"
 - For "Detect Poison and Disease", the relevant tags are "poison" and "disease"
 - Animations for both "Detect Evil and Good" as well as "Detect Poison and Disease" can be set in the "Animations Settings" tab. 
-- Custom tags and their corresponding effects can be defined in the settings. 
-- For Custom tags, the effect field MUST contain a JB2A Sequencer DB path. These tags will be used if the "Detect Type" is set to "Custom"
+- Custom tags and their corresponding effects can be defined in the settings
 
 ![detect-stuff-screen-A](https://user-images.githubusercontent.com/32877348/162688616-1f7aa008-6d3c-49d1-99fd-e983f943eab6.png)
 ![detect-stuff-screen-B](https://user-images.githubusercontent.com/32877348/162688619-42bedf0b-dada-43d6-94e4-628455dfe46b.png)
